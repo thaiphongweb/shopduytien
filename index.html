@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Mua sắm trực tuyến</title>
+    <link rel="shortcut icon" href="images/icon.png" type="image/x-icon" />
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+      integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <a class="icon" href="#">Cửa hàng Duy Tiến</a>
+      <nav>
+        <ul id="openUl">
+          <i
+            class="fa-solid fa-circle-xmark"
+            onclick="closeNav()"
+            id="nav-hide"
+          ></i>
+          <li><a class="active" href="#">Trang chủ </a></li>
+          <li><a href="">Sản phẩm </a></li>
+          <li><a href="">Tin tức </a></li>
+          <li><a href="">Về chúng tôi </a></li>
+          <li><a href="">Liên hệ </a></li>
+          <li>
+            <a href="#"
+              ><span class="material-symbols-outlined"> shopping_cart </span></a
+            >
+          </li>
+        </ul>
+        <i class="fa-solid fa-bars" onclick="openNav()" id="nav-open"></i>
+      </nav>
+    </header>
+
+    <section id="hero">
+      <h4>Khuyết mãi siêu khủng</h4>
+      <h2>Giảm giá tận đáy</h2>
+      <h1>Cho tất cả sản phẩm</h1>
+      <p>Tiết kiệm lên đến <span>trên 70% </span>giá trị</p>
+      <div>Mua ngay</div>
+    </section>
+
+    <section id="features">
+      <i id="left" class="fa-solid fa-angle-left"></i>
+      <div class="carousel_test">
+        <div class="fe-card">
+          <img src="images/f1.png" alt="feture_card_img" />
+          <h6>Ship miễn phí</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f5.png" alt="feture_card_img" />
+          <h6>Dịch vụ thân thiện</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f2.png" alt="feture_card_img" />
+          <h6>Đặt hàng online</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f3.png" alt="feture_card_img" />
+          <h6>Tiết kiệm</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f4.png" alt="feture_card_img" />
+          <h6>Khuyến mãi</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f2.png" alt="feture_card_img" />
+          <h6>Đặt hàng online</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f5.png" alt="feture_card_img" />
+          <h6>Dịch vụ thân thiện</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f2.png" alt="feture_card_img" />
+          <h6>Đặt hàng online</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f6.png" alt="feture_card_img" />
+          <h6>Hỗ trợ 24/7</h6>
+        </div>
+        <div class="fe-card">
+          <img src="images/f2.png" alt="feture_card_img" />
+          <h6>Đặt hàng online</h6>
+        </div>
+      </div>
+      <i id="right" class="fa-solid fa-angle-right"></i>
+    </section>
+
+    <section id="product-1">
+      <h2>Sản phẩm chính</h2>
+      <p>Tập hợp các sản phẩm nổi bật</p>
+      <div class="container">
+        <div class="pro">
+          <img src="images/products/f1.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f2.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f3.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f4.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="pro">
+          <img src="images/products/f5.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f6.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f7.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f8.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="banner">
+      <h4>Repaire Servise</h4>
+      <h2>Up to <span>70% Off - All </span> & Accessories</h2>
+      <button>Explore More</button>
+    </section>
+
+    <section id="product-1">
+      <h2>Sản phẩm mới về</h2>
+      <p>Tổng hợp các sản phẩm theo mùa</p>
+      <div class="container">
+        <div class="pro">
+          <img src="images/products/f1.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f2.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f3.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f4.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="pro">
+          <img src="images/products/f5.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f6.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f7.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+        <div class="pro">
+          <img src="images/products/f8.jpg" alt="" />
+          <div class="des">
+            <span>Áo sắc màu cho man</span>
+            <h5 class="about">Áo ngắn tay đầy màu sắc</h5>
+            <div class="star">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star-half"></i>
+            </div>
+            <h4 class="proprise">$156</h4>
+          </div>
+          <a href="#"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="banner-2">
+      <div class="banner-box">
+        <h4>Khuyến mãi tận đáy</h4>
+        <h2>Mua 1 tặng 1</h2>
+        <span>Những sản phẩm cổ điển đẹp nhất</span>
+        <button>Xem thêm</button>
+      </div>
+      <div class="banner-box" id="banner-box2">
+        <h4>Sản phẩm mùa xuân</h4>
+        <h2>Hàng mới về</h2>
+        <span>Bộ sản phẩm xuân hè cho các tín đồ yêu thời trang</span>
+        <button>Tập hợp</button>
+      </div>
+    </section>
+
+    <section id="news">
+      <div class="news-text">
+        <h4>Đăng ký nhận thông tin</h4>
+        <p>
+          Cập nhật thông tin sản phẩm mới
+          <span> từ email đăng ký</span>
+        </p>
+      </div>
+      <div class="news-form">
+        <input
+          type="text"
+          name="Email"
+          placeholder="Nhập email để nhận thông tin"
+          id=""
+        />
+        <button>Đăng ký</button>
+      </div>
+    </section>
+
+    <footer id="footer">
+      <div class="col">
+        <a class="icon" href="#">Cửa hàng Duy Tiến</a>
+        <h4>Liên hệ</h4>
+        <p><strong>Địa chỉ:</strong>Duy Tiến, Vietnam</p>
+        <p><strong>Số điện thoại:</strong>+918002579962</p>
+        <p><strong>Giờ mở cửa:</strong>10:00 - 18:00(Monday - Sunday)</p>
+        <h4>Theo dõi</h4>
+        <div class="follow-icons">
+          <a target="_blank" href="https://www.linkedin.com/in/abc/"
+            ><i class="fa-brands fa-linkedin"></i
+          ></a>
+          <a target="_blank" href="https://www.facebook.com/abc/"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a target="_blank" href="https://twitter.com/abc"
+            ><i class="fa-brands fa-twitter"></i
+          ></a>
+          <a target="_blank" href="https://www.youtube.com/@billgates"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+          <a target="_blank" href="https://www.instagram.com/abc/"
+            ><i class="fa-brands fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+      <div class="col">
+        <h4>Giới thiệu</h4>
+        <a href="#">Về chúng tôi</a>
+        <a href="#">Thông tin giao hàng</a>
+        <a href="#">Chính sách bảo mật</a>
+        <a href="#">Điều khoản & Điều kiện</a>
+        <a href="#">Liên hệ chúng tôi</a>
+      </div>
+      <div class="col">
+        <h4>Tài khoản của tôi</h4>
+        <a href="#">Đăng nhập</a>
+        <a href="#">Xem giỏ hàng</a>
+        <a href="#">Danh sách yêu thích</a>
+        <a href="#">Theo dõi đơn hàng</a>
+        <a href="#">Trợ giúp</a>
+      </div>
+      <div class="col">
+        <h4>Cài đặt</h4>
+        <p>Từ App Store hoặc Google Play Store</p>
+        <div class="install-img">
+          <img src="images/app.jpg" alt="Download from App Store" />
+          <img src="images/play.jpg" alt="Download from Google Play Store" />
+        </div>
+        <p>Bảo mật thanh toán</p>
+        <img src="images/pay.png" alt="Download from Google Play Store" />
+      </div>
+    </footer>
+    <button class="top" onclick="topPage()">
+      <img src="images/arrow.png" />
+    </button>
+    <p id="copyright">© 2025 ShopDuyTien.vn - HTML, CSS and JavaScript</p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
